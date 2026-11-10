@@ -1,0 +1,13 @@
+qid,doc_id,model,score,decision
+Q1,d1,synthetic,90,include
+Q1,d2,synthetic,85,include
+Q1,d3,synthetic,60,uncertain
+Q1,d4,synthetic,10,exclude
+Q1,d5,synthetic,20,exclude
+Q1,d6,synthetic,40,uncertain
+Q2,d7,synthetic,80,include
+Q2,d8,synthetic,70,include
+Q2,d9,synthetic,55,uncertain
+Q2,d10,synthetic,15,exclude
+Q2,d11,synthetic,5,exclude
+Q2,d12,synthetic,0,exclude

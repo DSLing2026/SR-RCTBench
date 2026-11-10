@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srrctbench"
+version = "1.0.0"
+description = "Study-level evaluation for retrieval and screening in systematic reviews"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2"]
+license = {text = "MIT"}
+
+[project.scripts]
+srrctbench = "srrctbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

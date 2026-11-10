@@ -1,0 +1,41 @@
+{
+  "version": "synthetic-example",
+  "files": [
+    {
+      "path": "benchmark/included_studies.csv",
+      "sha256": "fa23194df1ff22221fb3c90d61da495333da9da39174cd68214d497ee90427ff"
+    },
+    {
+      "path": "benchmark/records.csv.gz",
+      "sha256": "6d85aba4038c143d94fd96c714b43ea71c07816d207153c32aa56f65f2c569f7"
+    },
+    {
+      "path": "benchmark/reviews.csv",
+      "sha256": "d4fb66ba4f1eb580e62cda7fa6b19b59f8e434337442553457fe8c26aa5fef74"
+    },
+    {
+      "path": "benchmark/screening_workload.csv",
+      "sha256": "7888c14c00dea878b4d989ddbf5cef01ffa9c92ac6490feb173b599f7a0a0626"
+    },
+    {
+      "path": "benchmark/study_records.csv",
+      "sha256": "57bfb026ee8614586747513a72b99d5ce8c68e0f968d8fed6fd3fe398e621ed6"
+    },
+    {
+      "path": "metadata/query_text_checksums.csv",
+      "sha256": "ce4ca5c36cd9d4dbd1afd894ac0e4471f9f08b9f76d7fbeec7e96b121de8296d"
+    },
+    {
+      "path": "tasks/llm_panel_pairs.csv",
+      "sha256": "f378ada0c0550f368151a92750f9d34ae4fd196246c1b4f3dd362e03c2f55cc7"
+    },
+    {
+      "path": "tasks/update_reviews.csv",
+      "sha256": "9b6050dcf022fcb31e33e3813acdabdec031c6e85fcb3bf870101f774a75f5d5"
+    },
+    {
+      "path": "tasks/update_studies.csv",
+      "sha256": "4fa62b2d60f9f878ee35f0cb63767f515d3e859dc61a526c9d8ebb0b15e6b1a8"
+    }
+  ]
+}

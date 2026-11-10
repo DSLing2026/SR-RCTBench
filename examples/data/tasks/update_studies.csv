@@ -1,0 +1,5 @@
+qid,study_uid,role,doc_ids
+Q1,S1,known,d1;d2
+Q1,S2,new,d3
+Q2,S3,known,d7
+Q2,S4,new,d8;d9

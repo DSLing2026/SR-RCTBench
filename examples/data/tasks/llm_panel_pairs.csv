@@ -1,0 +1,13 @@
+qid,doc_id,panel_study_id,label
+Q1,d1,S1,included
+Q1,d2,S1,included
+Q1,d3,S2,included
+Q1,d4,E1,excluded
+Q1,d5,E1,excluded
+Q1,d6,,unjudged
+Q2,d7,S3,included
+Q2,d8,S4,included
+Q2,d9,S4,included
+Q2,d10,E2,excluded
+Q2,d11,,unjudged
+Q2,d12,,unjudged
