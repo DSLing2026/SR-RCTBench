@@ -9,7 +9,9 @@ The foundation-data release contains review metadata, study-level inclusion/excl
 labels, report mappings, temporal splits, screening workloads and task definitions.
 Original Cochrane review bodies/eligibility text and PubMed abstracts are obtained by
 users under the source access conditions. IDs and exact text hashes support reconstruction
-checks. The data archive is prepared separately; its Zenodo link will be added after deposit.
+checks. The data are held in a Zenodo draft with reserved DOI
+[10.5281/zenodo.24123915](https://doi.org/10.5281/zenodo.24123915).
+The record is not yet public and is scheduled for publication before manuscript submission.
 See [DATA.md](DATA.md) for formats and source access.
 
 ## Install and try
@@ -69,4 +71,5 @@ The Python module `srrctbench.statistics` also provides Holm correction.
 
 Code: [MIT](LICENSE). Dataset compilation and project-contributed annotations:
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); third-party source rights
-remain with their owners. Dataset citation and archival DOI will accompany the data deposit.
+remain with their owners. The formal dataset citation will be added when the Zenodo record
+is published.
