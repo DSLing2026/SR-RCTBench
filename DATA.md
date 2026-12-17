@@ -1,11 +1,9 @@
 # Foundation data
 
-The dataset has a reserved Zenodo DOI,
+The dataset is publicly available on Zenodo under CC BY-NC 4.0:
 [10.5281/zenodo.24123915](https://doi.org/10.5281/zenodo.24123915).
-The record is currently a draft and its files are not publicly accessible. Publication is
-planned before manuscript submission; the DOI will be registered when the record is published.
 
-Once the archive is available, unzip `SR-RCTBench-data-v1.0.0.zip` and use its
+Download and unzip `SR-RCTBench-data-v1.0.0.zip` and use its
 `SR-RCTBench-data-v1.0.0/` directory.
 
 | File | Contents |

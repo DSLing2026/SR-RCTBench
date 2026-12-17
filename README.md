@@ -9,9 +9,8 @@ The foundation-data release contains review metadata, study-level inclusion/excl
 labels, report mappings, temporal splits, screening workloads and task definitions.
 Original Cochrane review bodies/eligibility text and PubMed abstracts are obtained by
 users under the source access conditions. IDs and exact text hashes support reconstruction
-checks. The data are held in a Zenodo draft with reserved DOI
+checks. The data are publicly available on Zenodo under CC BY-NC 4.0:
 [10.5281/zenodo.24123915](https://doi.org/10.5281/zenodo.24123915).
-The record is not yet public and is scheduled for publication before manuscript submission.
 See [DATA.md](DATA.md) for formats and source access.
 
 ## Install and try
